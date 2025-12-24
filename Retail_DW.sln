@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "Retail_DW", "Retail_DW\Retail_DW.dtproj", "{5B41E7A9-8C12-84F0-CD63-9551C0A377C8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5B41E7A9-8C12-84F0-CD63-9551C0A377C8}.Development|Default.ActiveCfg = Development
+		{5B41E7A9-8C12-84F0-CD63-9551C0A377C8}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {551F15EF-E75B-486B-A073-921E5874CC8B}
+	EndGlobalSection
+EndGlobal

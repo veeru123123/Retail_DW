@@ -1,0 +1,6 @@
+bin/
+obj/
+.vs/
+*.ispac
+*.user
+*.dtproj.user
